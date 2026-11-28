@@ -1,3 +1,7 @@
+v99.2.0
+- Merged upstream 22.6.5: reload on local M3U/XMLTV file change, catchup stream key fix,
+  updated zlib, XZ and pugixml
+
 v99.1.0
 - Recordings via recording server (setting "Recording server"): timers from EPG, instant
   recording, manual timers, series rules, recordings with resume and play count
